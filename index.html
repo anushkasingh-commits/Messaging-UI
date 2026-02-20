@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Messaging UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ICON SIDEBAR -->
+  <div class="icons">
+     <div class="icon activeIcon" data-tab="chat">💬</div>
+     <div class="icon" data-tab="star">⭐</div>
+     <div class="icon" data-tab="docs">📄</div>
+     <div class="icon" data-tab="profile">👤</div>
+ </div>
+
+  <!-- Profile -->
+  <div class="myProfile" id="myProfile">
+  <div class="profileTop">
+    <span>My Profile</span>
+    <button onclick="closeMyProfile()">✕</button>
+  </div>
+
+  <div class="profileContent">
+    <div class="profileAvatar">👩‍💻</div>
+    <h3>Anushka</h3>
+    <p>Website Developer</p>
+  </div>
+</div>
+
+  <!-- CHAT LIST -->
+  <div class="inbox">
+    <h2>Inbox</h2>
+
+    <div class="chat active">Leslie Alexander</div>
+    <div class="chat">Savannah Nguyen</div>
+    <div class="chat">Albert Flores</div>
+    <div class="chat">Marvin McKinney</div>
+    <div class="chat">Kathryn Murphy</div>
+  </div>
+
+  <!-- CHAT WINDOW -->
+  <div class="chatbox">
+
+    <div class="header">Leslie Alexander</div>
+
+    <div class="messages" id="messages">
+      <div class="msg left">Hey Alex, could you finish the report?</div>
+      <div class="msg right">Sure, wrapping it up.</div>
+    </div>
+
+    <div class="inputBox">
+      <input id="input" placeholder="Type a message..." />
+      <button onclick="send()">Send</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: sans-serif;
+}
+
+body{
+  background:#f5f6fa;
+  height:100vh;
+}
+
+.app{
+  display:flex;
+  height:100vh;
+}
+
+/* ICON BAR */
+.icons{
+  width:70px;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:20px;
+  gap:20px;
+  border-right:1px solid #ddd;
+}
+
+/* INBOX */
+.inbox{
+  width:260px;
+  background:#fff;
+  padding:20px;
+  border-right:1px solid #ddd;
+}
+
+.chat{
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.chat:hover{
+  background:#f1f2f6;
+}
+
+.active{
+  background:#e3f2fd;
+}
+
+/* CHAT AREA */
+.chatbox{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+.header{
+  padding:18px;
+  border-bottom:1px solid #ddd;
+  background:#fff;
+  font-weight:bold;
+}
+
+.messages{
+  flex:1;
+  padding:20px;
+  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.msg{
+  padding:10px 14px;
+  max-width:250px;
+  border-radius:12px;
+}
+
+.left{
+  background:#e4e6eb;
+  align-self:flex-start;
+}
+
+.right{
+  background:#2196f3;
+  color:white;
+  align-self:flex-end;
+}
+
+.inputBox{
+  display:flex;
+  padding:15px;
+  gap:10px;
+  background:#fff;
+  border-top:1px solid #ddd;
+}
+
+input{
+  flex:1;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.icon{
+  cursor:pointer;
+  padding:10px;
+  border-radius:10px;
+}
+
+.activeIcon{
+  background:#e3f2fd;
+}
+
+button{
+  padding:10px 16px;
+  border:none;
+  background:#2196f3;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px){
+
+  .icons{
+    display:none;
+  }
+
+  .inbox{
+    width: 40%;
+    padding:10px;
+  }
+
+  .chatbox{
+    width:60%;
+  }
+
+  .msg{
+    max-width:70%;
+  }
+}
+
+/* 📱 EXTRA SMALL PHONES */
+@media (max-width: 500px){
+
+  .inbox{
+    display:none;
+  }
+
+  .chatbox{
+    width:100%;
+  }
+
+  .header{
+    text-align:center;
+  }
+}
+.time{
+  font-size:11px;
+  opacity:0.6;
+  margin-top:4px;
+  text-align:right;
+}
+
+/*profile*/
+
+.myProfile{
+  position:fixed;
+  right:-300px;
+  top:0;
+  width:260px;
+  height:100%;
+  background:white;
+  border-left:1px solid #ddd;
+  transition:0.3s;
+  z-index:10;
+}
+
+.myProfile.show{
+  right:0;
+}
+
+.profileTop{
+  display:flex;
+  justify-content:space-between;
+  padding:16px;
+  border-bottom:1px solid #ddd;
+  font-weight:bold;
+}
+
+.profileContent{
+  text-align:center;
+  padding:30px;
+}
+
+.profileAvatar{
+  font-size:60px;
+  margin-bottom:10px;
+}
